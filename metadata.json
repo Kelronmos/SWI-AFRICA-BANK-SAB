@@ -1,0 +1,6 @@
+{
+  "name": "Africa Bank",
+  "description": "Africa-first governed digital bank and verifiable ledger with strict deposit segregation, 75/25 Children's Fund profit allocation, hash-chained evidence receipts, and Gemini treasury intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+SWI AFRICA BANK SAB (UDF) — Hostinger public_html Deployment Instructions
+=====================================================================
+
+1. Upload every file inside this public_html/ folder (including the hidden .htaccess file)
+   into your Hostinger domain's public_html/ directory via Hostinger File Manager or SFTP.
+2. Ensure SSL is active in Hostinger hPanel (the included .htaccess enforces HTTPS and
+   configures SPA routing and browser security headers).
+3. To regenerate this folder after edits, run:
+     npm run build:hostinger
+4. Note: All sample names and ledger balances in this web application are illustrative
+   sandbox figures only. For full server-side scrypt authentication and Gemini treasury
+   intelligence, host the Node server (npm run start) with GEMINI_API_KEY and
+   AFRICA_BANK_BOARD_PASSCODE configured.
